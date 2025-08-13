@@ -1,0 +1,169 @@
+/* Reset some defaults */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.5;
+}
+
+/* Container adjustments */
+.container {
+  width: 100%;
+  padding: 0 20px;
+}
+
+/* Navbar */
+.naivbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 10px 0;
+}
+
+.naivbar img {
+  max-width: 100%;
+  height: auto;
+}
+
+.leftnaivbar img {
+  height: 40px;
+}
+
+.midnaivbar {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.midnaivbar div {
+  cursor: pointer;
+}
+
+.rightnaivbar {
+  display: flex;
+  gap: 10px;
+}
+
+/* Content sections */
+.content-container {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.content-container1,
+.content-container2 {
+  flex: 1 1 300px;
+}
+
+.content-container img {
+  max-width: 100%;
+  height: auto;
+}
+
+.heading pre {
+  font-size: 2rem;
+  white-space: pre-wrap;
+}
+
+/* Page grids */
+.container-2page,
+.container-3page,
+.container-4page {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin: 20px 0;
+}
+
+.container-2page > div,
+.container-3page > div,
+.container-4page > div {
+  flex: 1 1 calc(33.333% - 20px);
+}
+
+.container-2page img,
+.container-3page img,
+.container-4page img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Buttons */
+.button-div {
+  text-align: center;
+  margin: 20px 0;
+}
+
+.button-div button {
+  padding: 10px 20px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+/* Responsive text blocks */
+.container-3,
+.container-4 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.container-3part-1,
+.container-3part-2,
+.container-4part-1,
+.container-4part-2 {
+  flex: 1 1 300px;
+}
+
+.container-3part-1 img,
+.container-4part-2 img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Media Queries */
+@media (max-width: 768px) {
+  .midnaivbar {
+    justify-content: center;
+    text-align: center;
+  }
+  .content-container {
+    flex-direction: column;
+    text-align: center;
+  }
+  .container-2page > div,
+  .container-3page > div,
+  .container-4page > div {
+    flex: 1 1 100%;
+  }
+  .heading pre {
+    font-size: 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .naivbar {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .midnaivbar {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .heading pre {
+    font-size: 1.2rem;
+  }
+  .button-div button {
+    width: 100%;
+  }
+}

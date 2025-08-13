@@ -1,0 +1,204 @@
+/* Global reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+   
+}
+
+/* Main container */
+.container {
+    width: 100%;
+    min-height: 100vh;
+}
+
+/* Navbar */
+.naivbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    padding: 0.5rem 1rem;
+    box-shadow: rgba(0, 0, 0, 0.24) 0px 3px 8px;
+}
+
+.leftnaivbar  {
+    height: 2.5rem;
+    max-width: 100%;
+}
+
+.midnaivbar {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+#Skillfyiconimg {
+    height: 2rem;
+}
+
+.rightnaivbar {
+    display: flex;
+    gap: 0.5rem;
+    align-items: center;
+}
+
+#searchiconimg {
+    height: 1.5rem;
+    width: auto;
+}
+
+#usericonimg {
+    height: 2rem;
+    width: auto;
+}
+
+/* Content section */
+.content-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding: 1rem;
+    align-items: center;
+}
+
+.content-container1,
+.content-container2 {
+    flex: 1 1 300px;
+}
+
+.heading {
+    font-size: 2rem;
+}
+
+#apple-icon,
+#playstore-icon {
+    height: 3rem;
+}
+
+/* Banner image */
+#banner-page-1 {
+    width: 100%;
+    height: auto;
+}
+
+/* Headings */
+.heading-page2,
+.heading-page3,
+.heading-page4,
+.heading-page5 {
+    font-size: 2rem;
+    padding: 1rem;
+}
+
+/* Course grids */
+.container-2page,
+.container-3page,
+.container-4page {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+    padding: 1rem;
+}
+
+.container-2page img,
+.container-3page img,
+.container-4page img {
+    width: 100%;
+    max-width: 25rem;
+    height: auto;
+    border-radius: 10%;
+    border: solid black;
+}
+
+/* Buttons */
+.button-div {
+    text-align: center;
+    margin: 1rem 0;
+}
+
+.button-div button {
+    padding: 0.8rem 1.5rem;
+    font-size: 1rem;
+}
+
+/* Section 3 & 4 containers */
+.container-3,
+.container-4 {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding: 1rem;
+}
+
+.container-3part-1,
+.container-3part-2,
+.container-4part-1,
+.container-4part-2 {
+    flex: 1 1 300px;
+}
+
+.container-3part-1 img,
+.container-4part-2 img {
+    width: 100%;
+    height: auto;
+}
+
+.container-3part-2 {
+    background-color: rgb(9, 9, 79);
+    color: aliceblue;
+    padding: 1rem;
+    font-size: 1.1rem;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1024px) {
+    .heading {
+        font-size: 1.5rem;
+    }
+    .container-2page img,
+    .container-3page img,
+    .container-4page img {
+        max-width: 20rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .midnaivbar {
+        justify-content: center;
+    }
+    .content-container {
+        flex-direction: column;
+        text-align: center;
+    }
+    .heading {
+        font-size: 1.4rem;
+    }
+    .container-2page img,
+    .container-3page img,
+    .container-4page img {
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .naivbar {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .midnaivbar {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+    .heading {
+        font-size: 1.2rem;
+    }
+    .button-div button {
+        width: 100%;
+    }
+}
